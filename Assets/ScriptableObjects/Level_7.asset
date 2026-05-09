@@ -1,0 +1,395 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87326fddf6e7b7f418179acaa00b1ce2, type: 3}
+  m_Name: Level_7
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  RackCapacity: 7
+  TargetMatches: 21
+  Tiles:
+  - Id: 0
+    Type: 1
+    IsRemoved: 0
+    Position: {x: 0.019999921, y: 0.6100001}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 1
+    Type: 5
+    IsRemoved: 0
+    Position: {x: -0.36999965, y: -1.9699998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 2
+    Type: 2
+    IsRemoved: 0
+    Position: {x: 0.3720007, y: -0.48000002}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 3
+    Type: 0
+    IsRemoved: 0
+    Position: {x: -0.36999965, y: 0.28000003}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 4
+    Type: 7
+    IsRemoved: 0
+    Position: {x: 1.1150002, y: 1.6960003}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 5
+    Type: 0
+    IsRemoved: 0
+    Position: {x: -1.8699996, y: -1.9699998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 6
+    Type: 0
+    IsRemoved: 0
+    Position: {x: -1.1179998, y: -0.48000002}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 7
+    Type: 6
+    IsRemoved: 0
+    Position: {x: -1.4819999, y: -3.06}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 8
+    Type: 7
+    IsRemoved: 0
+    Position: {x: -0.7300001, y: -2.2999997}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 9
+    Type: 0
+    IsRemoved: 0
+    Position: {x: 0.3720007, y: -2.7199998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 10
+    Type: 3
+    IsRemoved: 0
+    Position: {x: -0.7300001, y: -3.06}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 11
+    Type: 1
+    IsRemoved: 0
+    Position: {x: -2.2219992, y: -1.5499997}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 12
+    Type: 0
+    IsRemoved: 0
+    Position: {x: -1.4819999, y: -2.2999997}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 13
+    Type: 8
+    IsRemoved: 0
+    Position: {x: -1.1179998, y: -1.9699998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 14
+    Type: 0
+    IsRemoved: 0
+    Position: {x: 0.018000066, y: -1.5499996}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 15
+    Type: 5
+    IsRemoved: 0
+    Position: {x: 0.3720007, y: -1.23}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 16
+    Type: 8
+    IsRemoved: 0
+    Position: {x: -2.2219992, y: -2.2999997}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 17
+    Type: 0
+    IsRemoved: 0
+    Position: {x: -2.6099997, y: -1.23}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 18
+    Type: 7
+    IsRemoved: 0
+    Position: {x: -1.8699996, y: 0.28000003}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 19
+    Type: 0
+    IsRemoved: 0
+    Position: {x: 0.3630004, y: 0.9460004}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 20
+    Type: 7
+    IsRemoved: 0
+    Position: {x: 1.1099997, y: -1.23}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 21
+    Type: 0
+    IsRemoved: 0
+    Position: {x: 2.63, y: -2.7199998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 22
+    Type: 1
+    IsRemoved: 0
+    Position: {x: 2.2719998, y: -0.060000017}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 23
+    Type: 0
+    IsRemoved: 0
+    Position: {x: 1.52, y: -1.5499997}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 24
+    Type: 8
+    IsRemoved: 0
+    Position: {x: -2.2219992, y: -0.8099999}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 25
+    Type: 5
+    IsRemoved: 0
+    Position: {x: -0.7300001, y: -1.5499997}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 26
+    Type: 10
+    IsRemoved: 0
+    Position: {x: -1.1179998, y: -2.7199998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 27
+    Type: 6
+    IsRemoved: 0
+    Position: {x: -1.1179998, y: -1.23}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 28
+    Type: 9
+    IsRemoved: 0
+    Position: {x: -0.36999965, y: -1.23}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 29
+    Type: 6
+    IsRemoved: 0
+    Position: {x: 0.018000066, y: -0.8099999}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 30
+    Type: 9
+    IsRemoved: 0
+    Position: {x: -1.1179998, y: -3.48}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 31
+    Type: 6
+    IsRemoved: 0
+    Position: {x: -1.4819999, y: -0.060000017}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 32
+    Type: 8
+    IsRemoved: 0
+    Position: {x: -1.4819999, y: -1.5499997}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 33
+    Type: 4
+    IsRemoved: 0
+    Position: {x: -2.61, y: -0.4799999}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 34
+    Type: 9
+    IsRemoved: 0
+    Position: {x: 0.018000066, y: -2.2999997}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 35
+    Type: 8
+    IsRemoved: 0
+    Position: {x: 1.52, y: -0.8099999}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 36
+    Type: 0
+    IsRemoved: 0
+    Position: {x: -2.61, y: -1.9699998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 37
+    Type: 0
+    IsRemoved: 0
+    Position: {x: 2.2719998, y: -1.5499997}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 38
+    Type: 8
+    IsRemoved: 0
+    Position: {x: -1.8699996, y: -2.7199998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 39
+    Type: 6
+    IsRemoved: 0
+    Position: {x: 1.8699999, y: -0.48000002}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 40
+    Type: 6
+    IsRemoved: 0
+    Position: {x: 0.3720007, y: -1.9699998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 41
+    Type: 0
+    IsRemoved: 0
+    Position: {x: 2.2719998, y: -2.2999997}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 42
+    Type: 7
+    IsRemoved: 0
+    Position: {x: -1.8699996, y: -0.48000002}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 43
+    Type: 4
+    IsRemoved: 0
+    Position: {x: -1.1179998, y: 0.28000003}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 44
+    Type: 3
+    IsRemoved: 0
+    Position: {x: -0.36999965, y: -0.48000002}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 45
+    Type: 6
+    IsRemoved: 0
+    Position: {x: 1.8699999, y: -1.9699998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 46
+    Type: 4
+    IsRemoved: 0
+    Position: {x: 0.76800007, y: 1.3699998}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 47
+    Type: 4
+    IsRemoved: 0
+    Position: {x: -1.87, y: -1.14}
+    Layer: 2
+    BlockerCount: 0
+  - Id: 48
+    Type: 7
+    IsRemoved: 0
+    Position: {x: -0.7300001, y: -0.8099999}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 49
+    Type: 10
+    IsRemoved: 0
+    Position: {x: -1.8699996, y: -1.23}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 50
+    Type: 4
+    IsRemoved: 0
+    Position: {x: 2.63, y: 0.28000003}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 51
+    Type: 5
+    IsRemoved: 0
+    Position: {x: -1.4819999, y: -0.8099999}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 52
+    Type: 5
+    IsRemoved: 0
+    Position: {x: -0.36999965, y: -3.48}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 53
+    Type: 0
+    IsRemoved: 0
+    Position: {x: -0.73, y: -0.06}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 54
+    Type: 2
+    IsRemoved: 0
+    Position: {x: 2.63, y: -1.9699998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 55
+    Type: 6
+    IsRemoved: 0
+    Position: {x: 2.63, y: -0.48000002}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 56
+    Type: 0
+    IsRemoved: 0
+    Position: {x: -0.36999965, y: -2.7199998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 57
+    Type: 10
+    IsRemoved: 0
+    Position: {x: 2.2719998, y: -0.8099999}
+    Layer: 1
+    BlockerCount: 0
+  - Id: 58
+    Type: 5
+    IsRemoved: 0
+    Position: {x: -1.8699996, y: -3.48}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 59
+    Type: 3
+    IsRemoved: 0
+    Position: {x: -2.6099997, y: -2.7199998}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 60
+    Type: 4
+    IsRemoved: 0
+    Position: {x: 2.63, y: -1.23}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 61
+    Type: 6
+    IsRemoved: 0
+    Position: {x: 1.8699999, y: -1.23}
+    Layer: 0
+    BlockerCount: 0
+  - Id: 62
+    Type: 2
+    IsRemoved: 0
+    Position: {x: 0.76000065, y: -1.5499997}
+    Layer: 1
+    BlockerCount: 0

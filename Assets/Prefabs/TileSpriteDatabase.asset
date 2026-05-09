@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e212f5b96649a147b209f372a293854, type: 3}
+  m_Name: TileSpriteDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::TileSpriteDatabase
+  Entries:
+  - Type: 0
+    Sprite: {fileID: -855298285791758126, guid: ef1324991a2dca94ba01ba8f3a091f7d, type: 3}
+  - Type: 1
+    Sprite: {fileID: 6937817954938267909, guid: a00f05db231df3f4d9dd16279848aaa9, type: 3}
+  - Type: 2
+    Sprite: {fileID: -6470460504253458178, guid: 38c293c49f4c5f947b7fa60bddf4ecd4, type: 3}
+  - Type: 3
+    Sprite: {fileID: -4178046375966092550, guid: 6fbf91087567c0d468d41af49edfad6d, type: 3}
+  - Type: 4
+    Sprite: {fileID: 4130640169021434097, guid: 290ec1e6143e454499d6d9b7e2d13e3a, type: 3}
+  - Type: 5
+    Sprite: {fileID: 3465286685962602723, guid: 08d8627198c4b1c4b90072e993caa287, type: 3}
+  - Type: 6
+    Sprite: {fileID: 7028616704906629411, guid: 3731aa8b5dc7d074f9706e45a15cab66, type: 3}
+  - Type: 7
+    Sprite: {fileID: 8288426215254106694, guid: 505f3a8166cba1b4fb4ee42738b0c3a0, type: 3}
+  - Type: 8
+    Sprite: {fileID: 4113829005332862926, guid: 497db573112fe714a97f134465631a06, type: 3}
+  - Type: 9
+    Sprite: {fileID: -5099292496197868168, guid: c641a71b9c1313d4cabe384e2ad37615, type: 3}
+  - Type: 10
+    Sprite: {fileID: -2966200626249415253, guid: 127dee03ef8e16640a1f92f9a0bd8346, type: 3}
+  - Type: 11
+    Sprite: {fileID: -1540426309290004842, guid: 2412fa8447a06a04fb381df8877e7010, type: 3}
+  - Type: 12
+    Sprite: {fileID: 8389134475083476877, guid: c400e002f6e715b4087bbccc9a092cae, type: 3}
+  - Type: 13
+    Sprite: {fileID: -6270953770400647376, guid: cac865681d0b0cd46afcc7fdfcdfea28, type: 3}
